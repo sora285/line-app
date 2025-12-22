@@ -59,11 +59,19 @@
     <label>イベント名</label>
     <input type="text" name="title" required>
 
-    <label>日付</label>
-    <input type="date" name="date" required>
+	<h3>日時</h3>
 
-    <label>時間</label>
-    <input type="time" name="time" required>
+	<label>開始</label>
+	<div style="display:flex; gap:10px;">
+  <input type="date" name="startDate" required>
+  <input type="time" name="startTime" required>
+	</div>
+
+	<label>終了</label>
+	<div style="display:flex; gap:10px;">
+  <input type="date" name="endDate" required>
+  <input type="time" name="endTime" required>
+	</div>
 
     <label>場所</label>
     <input type="text" name="location" required>
